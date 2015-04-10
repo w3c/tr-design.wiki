@@ -23,7 +23,7 @@ For the purpose of this project, we have two high-level rules to guarantee ourse
 4. Ensure that individuals can read properly the normative and non-normative parts of a specification when scripting is disabled or not available;
 5. Consider the impact of the design on the W3C publication ecosystem: publication tools, authoring tools, editors
 6. Ensure that the W3C Brand and general W3C website integration is respected, per the W3C Communications Team;
-7. Consider the compatibility risks (past, present, and future) and the long term maintenance
+7. Consider the Web user agent compatibility risks (past, present, and future) and the long term maintenance
 
 
 ## W3C Process for producing a new /TR design
