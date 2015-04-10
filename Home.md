@@ -9,11 +9,10 @@ For the purpose of this project, we have two high-level rules to guarantee ourse
 
 ### Consequences and considerations
 
-1. There are no backward compatibility issues since we never change the style of documents already published through this project.
-2. New styles MUST NOT accommodate the large set of documents published in the past by W3C.
-3. New styles MUST accommodate the set of documents published within a given year.
-4. Unique style among all W3C /TR documents is no longer guaranteed. Two W3C Recommendations published in two different years MAY look completely different. While consistency from year to year is NOT required, it should be kept in mind and balanced.
-5. A new /TR design does NOT have to address all possible future refinements before being adopted, such as taking into account all possible future user preferences and how to display all future combinations of those.
+1. There are no backward compatibility issues since we never change the style of documents already published and the new design MAY NOT accommodate the large set of documents published in the past by W3C.
+2. New styles MUST accommodate the set of documents published within a given year.
+3. Unique style among all W3C /TR documents is no longer guaranteed. Two W3C Recommendations published in two different years MAY look completely different. While consistency from year to year is NOT required, it should be kept in mind and balanced.
+4. A new /TR design does NOT have to address all possible future refinements before being adopted, such as taking into account all possible future user preferences and how to display all future combinations of those.
 
 ## Guidelines for a proper /TR design
 
