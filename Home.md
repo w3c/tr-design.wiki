@@ -28,3 +28,13 @@ Here are some consequences and considerations from the two rules above:
 
 ## W3C Process for producing a new /TR design
 
+For any given year:
+
+1. No general proposals for a new design can be made after September 30.
+2. No final design can be proposed after October 31. This is intended to ensure a minimum of one month for wide review of the final design.
+3. The deadline to obtain Director approval for a final design is October 31. As a consequence, no substantive changes can be made to a final design after that date. This is intended to guarantee a minimum of one month advanced notice for the W3C publication ecosystem (publication tools, authoring tools, editors).
+4. The new /TR design becomes effective on January 1st of the following year;
+
+One _Design Point Person_ will be in charge of proposing the final design, ensure [wide reviews](http://www.w3.org/2014/Process-20140801/#wide-review), address comments, and obtain Director approval for adoption.
+
+The W3C webmaster will deployed the new style sheets and associated assets no later than December 1st, if approved by the Director.
