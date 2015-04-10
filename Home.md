@@ -7,7 +7,7 @@ For the purpose of this project, we have two high-level rules to guarantee ourse
 1. **W3C MUST NOT change the design and style of documents published in the past.**
 2. **W3C MAY adopt a new /TR design only once per year, on January 1st.**
 
-Here are some consequences and considerations from the two rules above:
+### Consequences and considerations
 
 1. There are no backward compatibility issues since we never change the style of documents already published through this project.
 2. New styles MUST NOT accommodate the large set of documents published in the past by W3C.
