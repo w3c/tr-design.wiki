@@ -3,10 +3,12 @@
 ## Engagement Rules
 
 For the purpose of this project, we have two high-level rules for the redesign to guarantee ourselves to be efficient and creative:
+
 1. W3C MUST NOT change the design and style of documents published in the past.
 2. W3C MAY adopt a new /TR design only once per year, on January 1st.
 
 Here are some consequences and considerations from the two rules above:
+
 1. There are no backward compatibility issues since we never change the style of documents already published through this project.
 2. New styles MUST NOT accommodate the large set of documents published in the past by W3C.
 3. New styles MUST accommodate the set of documents published within a given year.
@@ -20,6 +22,9 @@ Here are some consequences and considerations from the two rules above:
 3. Consider the different languages, scripts, and cultures from around the world;
 4. Ensure that individuals can read properly the normative and non-normative parts of a specification when scripting is disabled or not available;
 5. Consider the impact of the design on the W3C publication ecosystem: publication tools, authoring tools, editors
+6. Ensure that the W3C Brand and general W3C website integration is respected, per the W3C Communications Team;
+7. Consider the compatibility risks (past, present, and future) and the long term maintenance
+
 
 ## W3C Process for producing a new /TR design
 
