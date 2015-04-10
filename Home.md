@@ -34,6 +34,6 @@ For any given year:
 3. The deadline to obtain Director approval for a final design is October 31. As a consequence, no substantive changes can be made to a final design after that date. This is intended to guarantee a minimum of one month advanced notice for the W3C publication ecosystem (publication tools, authoring tools, editors).
 4. The new /TR design becomes effective on January 1st of the following year;
 
-One _Design Point Person_ will be in charge of proposing the final design, ensure [wide reviews](http://www.w3.org/2014/Process-20140801/#wide-review), address comments, and obtain Director approval for adoption. This person should engage with the W3C Community at large.
+One _Design Point Person_ will be in charge of proposing the final design, ensure [wide reviews](http://www.w3.org/2014/Process-20140801/#wide-review), address comments, and obtain Director approval for adoption. This person should engage with the W3C Community at large and consider using the W3C Technical Plenary to facilitate wide review.
 
 The W3C webmaster will deploy the new style sheets and associated assets no later than December 1st, if approved by the Director.
