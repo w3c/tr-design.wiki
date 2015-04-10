@@ -31,7 +31,7 @@ For the purpose of this project, we have two high-level rules to guarantee ourse
 For any given year:
 
 1. No general proposals for a new design can be made after September 30.
-2. No final design can be proposed after October 31. This is intended to ensure a minimum of one month for wide review of the final design.
+2. No final design can be proposed after October 31. This is intended to ensure a minimum of one month for wide review of the final design before formal adoption.
 3. The deadline to obtain Director approval for a final design is November 30. As a consequence, no substantive changes can be made to a final design after that date. This is intended to guarantee a minimum of one month advanced notice for the W3C publication ecosystem (publication tools, authoring tools, editors).
 4. The new /TR design becomes effective on January 1st of the following year;
 
