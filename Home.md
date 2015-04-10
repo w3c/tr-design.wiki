@@ -1,0 +1,23 @@
+Welcome to the /TR redesign wiki!
+
+For the purpose of this project, we have two high-level rules for the redesign to guarantee ourselves to be efficient and creative:
+1. W3C MUST NOT change the design and style of documents published in the past.
+2. W3C MAY adopt a new /TR design only once per year, on January 1st.
+
+Here are some consequences and considerations from the two rules above:
+1. There are no backward compatibility issues since we never change the style of documents already published through this project.
+2. New styles MUST NOT accommodate the large set of documents published in the past by W3C.
+3. New styles MUST accommodate the set of documents published within a given year.
+4. Unique style among all W3C /TR documents is no longer guaranteed. Two W3C Recommendations published in two different years MAY look completely different. While consistency from year to year is NOT required, it should be kept in mind and balanced.
+5. A new /TR design does NOT have to address all possible future refinements before being adopted, such as taking into account all possible future user preferences and how to display all future combinations of those.
+
+Guidelines for a proper /TR design
+
+1. Ensure the security and privacy of the individuals reading the specification;
+2. Ensure proper access by everyone regardless of disability;
+3. Consider the different languages, scripts, and cultures from around the world;
+4. Ensure that individuals can read properly the normative and non-normative parts of a specification when scripting is disabled or not available;
+5. Consider the impact of the design on the W3C publication ecosystem: publication tools, authoring tools, editors
+
+W3C Process for producing a new /TR design
+
